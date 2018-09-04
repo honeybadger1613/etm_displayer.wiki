@@ -1,8 +1,8 @@
-IDA Pro 7.0 плагин для отображения результата Coresight ETM трассировки perf'а
+IDA Pro 7.0 plugin for displaying the result of perf Coresight ETM tracing
 
-Входные данные:
+Input:
 
-Файл, содержащий трассу, записанную с помощью perf'а, собранного с поддержкой OpenCSD.
+File containing the track recorded with perf
 
 ![](https://github.com/honeybadger1613/etm_displayer/blob/master/img/input_format.jpg)
 
@@ -10,8 +10,9 @@ IDA Pro 7.0 плагин для отображения результата Core
 
 Alt + F8 -> Select trace file
 
-Отображение покрытия и дерева вызовов:
-Правая кнопка мыши -> Coverage..
+Code coverage and calls sequence:
+
+Right mouse button -> Coverage..
 
 ![](https://github.com/honeybadger1613/etm_displayer/blob/master/img/instructions.jpg)
 
